@@ -1,0 +1,13 @@
+# Compiled executables
+*.exe
+*.obj
+*.o
+
+# CUDA temporary files
+*.cubin
+*.ptx
+*.fatbin
+tmpxft_*
+
+# IDE files
+.vscode/
